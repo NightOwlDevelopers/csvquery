@@ -1,0 +1,5 @@
+region,product,amount,qty
+west,widget,42.5,3
+east,gadget,18.0,1
+west,gadget,9.75,2
+north,widget,120.0,10
